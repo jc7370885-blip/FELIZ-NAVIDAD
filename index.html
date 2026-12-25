@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b19">
+  <title>Feliz Navidad, Familia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="scene">
+    <header class="heading">
+      <p class="eyebrow"><span></span> UNA NOCHE PARA AGRADECER <span></span></p>
+      <h1>Feliz Navidad <em>Familia</em></h1>
+      <p class="subtitle">Que la magia de esta noche ilumine cada corazón.</p>
+    </header>
+
+    <section class="christmas" aria-label="Árbol de Navidad iluminado">
+      <div class="tree-wrap">
+        <div class="star">✦</div>
+        <div class="tree tree-top"></div>
+        <div class="tree tree-mid"></div>
+        <div class="tree tree-bottom"></div>
+        <div class="trunk"></div>
+        <div class="garland garland-one"></div>
+        <div class="garland garland-two"></div>
+        <div class="ornament o1"></div><div class="ornament o2"></div>
+        <div class="ornament o3"></div><div class="ornament o4"></div>
+        <div class="ornament o5"></div><div class="ornament o6"></div>
+        <div class="ornament o7"></div><div class="ornament o8"></div>
+        <div class="ornament o9"></div><div class="ornament o10"></div>
+        <div class="tree-glow"></div>
+      </div>
+      <div class="ground-glow"></div>
+    </section>
+
+    <section class="wish-card">
+      <div class="card-flourish">❧</div>
+      <p class="card-kicker">CON TODO NUESTRO CARIÑO</p>
+      <h2>Un abrazo lleno de amor</h2>
+      <p>
+        Que esta Navidad llegue a sus hogares con <strong>paz, salud y alegría</strong>.
+        Que nunca falten motivos para sonreír, fuerzas para cumplir sus sueños
+        y amor para mantenernos siempre unidos.
+      </p>
+      <p>
+        Deseamos de todo corazón que Dios bendiga cada paso de sus vidas,
+        cuide a cada integrante de nuestra familia y multiplique las cosas buenas
+        en este nuevo año. Que la esperanza, la unión y la felicidad nos acompañen hoy y siempre.
+      </p>
+      <div class="signature">¡Los queremos mucho! <span>♥</span></div>
+    </section>
+
+    <footer>
+      <span>✧</span> Que la luz de la Navidad viva siempre en nuestra familia <span>✧</span>
+    </footer>
+  </main>
+
+  <button class="snow-button" id="snowToggle" type="button" aria-pressed="true">
+    <span>❄</span> Pausar nieve
+  </button>
+  <script src="script.js"></script>
+</body>
+</html>
